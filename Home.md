@@ -10,7 +10,7 @@ Welcome to the qemu wiki!
 gdb u-boot -ex "target remote localhost:1234"
 ```
 
-# Serial
+# Serials
 
 ```
 ./qemu-system-arm -M idrac6-bmc -kernel ../../u-boot-idrac6/u-boot -serial vc -serial vc
