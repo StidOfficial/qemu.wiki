@@ -1,5 +1,11 @@
 Welcome to the qemu wiki!
 
+# Build
+
+```
+../configure --enable-gtk --enable-vte --target-list=arm-softmmu
+```
+
 # Debug
 
 ```
