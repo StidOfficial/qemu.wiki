@@ -24,13 +24,13 @@ gdb u-boot -ex "target remote localhost:1234"
 
 # Features
 
- Feature               | ATEN | AMI | DELL | comments
+ Feature               | ATEN | AMI | DELL | Comments
 -----------------------|------|-----|------|-------------------
- CPU: [ARM926EJ-S]     |      |     | ✓    |
+ CPU: [ARM926EJ-S]     |      |     | ✓    | Use `arm926`
  [Interrupt controller]|      |     | ✓    |
- [Timer]               |      |     | ✓    |
+ [Timer]               |      |     | ✓    | Same as `npcm7xx_timer`
  [Watchdog]            |      |     | ✓    | 
- [UART]                |      |     | ✓    |
+ [UART]                |      |     | ✓    | Standard `serial_mm_init`
  [Clock tree]          |      |     |      |
  [SPI/FIU]             |      |     | ✖    | Need rewrite
  BIOS flash access     |      |     |      |
