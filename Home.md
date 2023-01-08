@@ -6,6 +6,12 @@ Welcome to the qemu wiki!
 ../configure --enable-gtk --enable-vte --target-list=arm-softmmu
 ```
 
+## u-boot
+
+```
+PATH=$PATH:`realpath ../arm-softfloat-linux-gnu/bin/` make CROSS_COMPILE=arm-softfloat-linux-gnu-
+```
+
 # Debug
 
 ```
